@@ -1,6 +1,11 @@
 # 我的储物间 —— 静态资源导航站
 
-同款架构复刻自阿虚同学(axutongxue.com)：纯静态单页 + 零依赖 + 任意静态托管。
+[![Live Demo](https://img.shields.io/badge/Live-GitHub_Pages-2ea44f?style=flat-square)](https://liooo0.github.io/lio-nav/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+
+架构思路参考自阿虚同学（axutongxue.com）：纯静态单页 + `data.js` 数据分离 + 零依赖 + 任意静态托管。本站的 `js/app.js`、`css/style.css` 与页面结构为本仓库自行编写与维护。
+
+👉 **在线访问**：<https://liooo0.github.io/lio-nav/>
 
 ## 文件结构
 
